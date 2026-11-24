@@ -1,0 +1,2 @@
+07:22:43 | INFO | Navigating to https://crm.anhtester.com/admin
+07:22:45 | INFO | Authenticated as: admin@example.com
