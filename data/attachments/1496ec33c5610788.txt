@@ -1,3 +1,0 @@
-07:23:04 | INFO | Navigating to https://crm.anhtester.com/admin
-07:23:06 | INFO | Authenticated as: admin@example.com
-07:23:06 | ERROR | Test failed. Screenshot saved: screenshots/test_verify_progress_bar[chromium-invoice_progress].png

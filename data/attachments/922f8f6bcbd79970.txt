@@ -1,0 +1,33 @@
+05:43:21 | INFO | Creating new authentication session
+05:43:27 | INFO | Navigating to https://crm.anhtester.com/admin
+05:43:30 | INFO | Authenticated as: admin@example.com
+05:43:41 | INFO | Navigating to https://crm.anhtester.com/admin
+05:43:44 | INFO | Authenticated as: admin@example.com
+05:43:48 | INFO | Navigating to https://crm.anhtester.com/admin
+05:43:51 | INFO | Authenticated as: admin@example.com
+05:44:07 | INFO | Navigating to https://crm.anhtester.com/admin
+05:44:11 | INFO | Authenticated as: admin@example.com
+05:44:31 | INFO | Navigating to https://crm.anhtester.com/admin
+05:44:35 | INFO | Authenticated as: admin@example.com
+05:44:35 | INFO | Navigating to https://crm.anhtester.com/admin
+05:44:38 | INFO | Authenticated as: admin@example.com
+05:44:39 | INFO | Navigating to https://crm.anhtester.com/admin
+05:44:42 | INFO | Authenticated as: admin@example.com
+05:44:43 | INFO | Navigating to https://crm.anhtester.com/admin
+05:44:46 | INFO | Authenticated as: admin@example.com
+05:44:46 | INFO | Navigating to https://crm.anhtester.com/admin
+05:44:49 | INFO | Authenticated as: admin@example.com
+05:44:50 | INFO | Navigating to https://crm.anhtester.com/admin
+05:44:53 | INFO | Authenticated as: admin@example.com
+05:44:58 | INFO | Navigating to https://crm.anhtester.com/admin
+05:45:01 | INFO | Authenticated as: admin@example.com
+05:45:02 | ERROR | Test failed. Screenshot saved: screenshots/test_verify_progress_bar[chromium-invoice_progress].png
+05:45:02 | INFO | Navigating to https://crm.anhtester.com/admin
+05:45:05 | INFO | Authenticated as: admin@example.com
+05:45:06 | ERROR | Test failed. Screenshot saved: screenshots/test_verify_progress_bar[chromium-lead_progress].png
+05:45:06 | INFO | Navigating to https://crm.anhtester.com/admin
+05:45:09 | INFO | Authenticated as: admin@example.com
+05:45:10 | ERROR | Test failed. Screenshot saved: screenshots/test_verify_progress_bar[chromium-project_progress].png
+05:45:10 | INFO | Navigating to https://crm.anhtester.com/admin
+05:45:13 | INFO | Authenticated as: admin@example.com
+05:45:14 | ERROR | Test failed. Screenshot saved: screenshots/test_verify_progress_bar[chromium-task_progress].png
