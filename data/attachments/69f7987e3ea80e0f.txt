@@ -1,0 +1,3 @@
+05:15:25 | INFO | Creating new authentication session
+05:15:30 | INFO | Navigating to https://crm.anhtester.com/admin
+05:15:33 | INFO | Authenticated as: admin@example.com
