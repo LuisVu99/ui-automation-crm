@@ -1,4 +1,10 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Create a minimal contract, then delete it from the contracts list.","15439","test_delete_contract_successfully[chromium]","tests","2026-12-01","passed","2026-12-01","","test_delete_contract","",""
+"The second click reverses the order of the currently displayed rows.","0","test_sort_contracts_by_column_descending_on_second_click[chromium-Subject]","tests","2026-12-01","skipped","2026-12-01","","test_sort_contracts","",""
+"Verify dashboard menu item is highlighted","72","Verify dashboard menu is highlighted","tests","2026-12-01","passed","2026-12-01","TestDashboardDisplay","test_verify_db_main_element_display","",""
+"The first click sorts the currently displayed contracts ascending.","0","test_sort_contracts_by_column_ascending[chromium-Contract Value]","tests","2026-12-01","skipped","2026-12-01","","test_sort_contracts","",""
+"The first click sorts the currently displayed contracts ascending.","0","test_sort_contracts_by_column_ascending[chromium-Subject]","tests","2026-12-01","skipped","2026-12-01","","test_sort_contracts","",""
+"The second click reverses the order of the currently displayed rows.","0","test_sort_contracts_by_column_descending_on_second_click[chromium-Contract Value]","tests","2026-12-01","skipped","2026-12-01","","test_sort_contracts","",""
 "Verify progress bar fraction and percentage match expected values
         
         Args:
@@ -6,51 +12,45 @@
             widget_type: Type of progress bar (invoice, lead, project, task_not_finish)
             expected_fraction: Expected fraction value (e.g., ""3 / 6"")
             expected_percent: Expected percentage value (e.g., ""50.00"")
-        ","85","Verify lead progress bar values","tests","2026-11-28","failed","2026-11-28","TestProgressBars","test_verify_db_main_element_display","",""
-"The second click reverses the order of the currently displayed rows.","0","test_sort_contracts_by_column_descending_on_second_click[chromium-Start Date]","tests","2026-11-28","skipped","2026-11-28","","test_sort_contracts","",""
+        ","108","Verify invoice progress bar values","tests","2026-12-01","failed","2026-12-01","TestProgressBars","test_verify_db_main_element_display","",""
+"Verify progress bar fraction and percentage match expected values
+        
+        Args:
+            dashboard_page: Dashboard page object
+            widget_type: Type of progress bar (invoice, lead, project, task_not_finish)
+            expected_fraction: Expected fraction value (e.g., ""3 / 6"")
+            expected_percent: Expected percentage value (e.g., ""50.00"")
+        ","107","Verify task_not_finish progress bar values","tests","2026-12-01","failed","2026-12-01","TestProgressBars","test_verify_db_main_element_display","",""
+"Verify progress bar fraction and percentage match expected values
+        
+        Args:
+            dashboard_page: Dashboard page object
+            widget_type: Type of progress bar (invoice, lead, project, task_not_finish)
+            expected_fraction: Expected fraction value (e.g., ""3 / 6"")
+            expected_percent: Expected percentage value (e.g., ""50.00"")
+        ","110","Verify project progress bar values","tests","2026-12-01","failed","2026-12-01","TestProgressBars","test_verify_db_main_element_display","",""
+"Verify all dashboard widgets are displayed","475","Verify all widgets are displayed","tests","2026-12-01","passed","2026-12-01","TestDashboardDisplay","test_verify_db_main_element_display","",""
+"Verify progress bar fraction and percentage match expected values
+        
+        Args:
+            dashboard_page: Dashboard page object
+            widget_type: Type of progress bar (invoice, lead, project, task_not_finish)
+            expected_fraction: Expected fraction value (e.g., ""3 / 6"")
+            expected_percent: Expected percentage value (e.g., ""50.00"")
+        ","111","Verify lead progress bar values","tests","2026-12-01","failed","2026-12-01","TestProgressBars","test_verify_db_main_element_display","",""
+"The second click reverses the order of the currently displayed rows.","0","test_sort_contracts_by_column_descending_on_second_click[chromium-Customer]","tests","2026-12-01","skipped","2026-12-01","","test_sort_contracts","",""
+"Verify all header icons are displayed","302","Verify all header icons are displayed","tests","2026-12-01","passed","2026-12-01","TestDashboardDisplay","test_verify_db_main_element_display","",""
 "Verify search results match the search query
         
         Args:
             dashboard_page: Dashboard page object
             search_test_data: Fixture containing search username
-        ","4170","Verify search results match query","tests","2026-11-28","passed","2026-11-28","TestSearchFunctionality","test_verify_db_main_element_display","",""
-"Verify dashboard menu item is highlighted","59","Verify dashboard menu is highlighted","tests","2026-11-28","passed","2026-11-28","TestDashboardDisplay","test_verify_db_main_element_display","",""
-"The first click sorts the currently displayed contracts ascending.","0","test_sort_contracts_by_column_ascending[chromium-Subject]","tests","2026-11-28","skipped","2026-11-28","","test_sort_contracts","",""
-"Verify left menu is visible on dashboard","61","Verify left menu is visible","tests","2026-11-28","passed","2026-11-28","TestDashboardDisplay","test_verify_db_main_element_display","",""
-"Create a contract for Anh Tester 0109 and verify the saved details.","8530","test_create_contract_successfully[chromium]","tests","2026-11-28","passed","2026-11-28","","test_create_contract","",""
-"Create a customer and verify it is shown on the detail page.","3443","test_create_customer_successfully[chromium]","tests","2026-11-28","passed","2026-11-28","","test_create_customer","",""
-"The second click reverses the order of the currently displayed rows.","0","test_sort_contracts_by_column_descending_on_second_click[chromium-Customer]","tests","2026-11-28","skipped","2026-11-28","","test_sort_contracts","",""
-"The second click reverses the order of the currently displayed rows.","0","test_sort_contracts_by_column_descending_on_second_click[chromium-Contract Value]","tests","2026-11-28","skipped","2026-11-28","","test_sort_contracts","",""
-"Create a minimal contract, then delete it from the contracts list.","13810","test_delete_contract_successfully[chromium]","tests","2026-11-28","passed","2026-11-28","","test_delete_contract","",""
-"The first click sorts the currently displayed contracts ascending.","0","test_sort_contracts_by_column_ascending[chromium-Start Date]","tests","2026-11-28","skipped","2026-11-28","","test_sort_contracts","",""
-"Verify all header icons are displayed","125","Verify all header icons are displayed","tests","2026-11-28","passed","2026-11-28","TestDashboardDisplay","test_verify_db_main_element_display","",""
-"","61","Verify Dashboard page display successfully after login","tests","2026-11-28","passed","2026-11-28","","test_verify_dashboard_display","",""
-"Verify progress bar fraction and percentage match expected values
-        
-        Args:
-            dashboard_page: Dashboard page object
-            widget_type: Type of progress bar (invoice, lead, project, task_not_finish)
-            expected_fraction: Expected fraction value (e.g., ""3 / 6"")
-            expected_percent: Expected percentage value (e.g., ""50.00"")
-        ","81","Verify invoice progress bar values","tests","2026-11-28","failed","2026-11-28","TestProgressBars","test_verify_db_main_element_display","",""
-"Verify progress bar fraction and percentage match expected values
-        
-        Args:
-            dashboard_page: Dashboard page object
-            widget_type: Type of progress bar (invoice, lead, project, task_not_finish)
-            expected_fraction: Expected fraction value (e.g., ""3 / 6"")
-            expected_percent: Expected percentage value (e.g., ""50.00"")
-        ","84","Verify project progress bar values","tests","2026-11-28","failed","2026-11-28","TestProgressBars","test_verify_db_main_element_display","",""
-"Create a minimal contract, edit its required subject, and verify the update.","17792","test_edit_contract_successfully[chromium]","tests","2026-11-28","passed","2026-11-28","","test_edit_contract","",""
-"Verify progress bar fraction and percentage match expected values
-        
-        Args:
-            dashboard_page: Dashboard page object
-            widget_type: Type of progress bar (invoice, lead, project, task_not_finish)
-            expected_fraction: Expected fraction value (e.g., ""3 / 6"")
-            expected_percent: Expected percentage value (e.g., ""50.00"")
-        ","81","Verify task_not_finish progress bar values","tests","2026-11-28","failed","2026-11-28","TestProgressBars","test_verify_db_main_element_display","",""
-"The second click reverses the order of the currently displayed rows.","0","test_sort_contracts_by_column_descending_on_second_click[chromium-Subject]","tests","2026-11-28","skipped","2026-11-28","","test_sort_contracts","",""
-"The first click sorts the currently displayed contracts ascending.","0","test_sort_contracts_by_column_ascending[chromium-Customer]","tests","2026-11-28","skipped","2026-11-28","","test_sort_contracts","",""
-"The first click sorts the currently displayed contracts ascending.","0","test_sort_contracts_by_column_ascending[chromium-Contract Value]","tests","2026-11-28","skipped","2026-11-28","","test_sort_contracts","",""
-"Verify all dashboard widgets are displayed","577","Verify all widgets are displayed","tests","2026-11-28","passed","2026-11-28","TestDashboardDisplay","test_verify_db_main_element_display","",""
+        ","4013","Verify search results match query","tests","2026-12-01","passed","2026-12-01","TestSearchFunctionality","test_verify_db_main_element_display","",""
+"Create a contract for Anh Tester 0109 and verify the saved details.","9597","test_create_contract_successfully[chromium]","tests","2026-12-01","passed","2026-12-01","","test_create_contract","",""
+"The first click sorts the currently displayed contracts ascending.","0","test_sort_contracts_by_column_ascending[chromium-Start Date]","tests","2026-12-01","skipped","2026-12-01","","test_sort_contracts","",""
+"","83","Verify Dashboard page display successfully after login","tests","2026-12-01","passed","2026-12-01","","test_verify_dashboard_display","",""
+"Verify left menu is visible on dashboard","88","Verify left menu is visible","tests","2026-12-01","passed","2026-12-01","TestDashboardDisplay","test_verify_db_main_element_display","",""
+"The first click sorts the currently displayed contracts ascending.","0","test_sort_contracts_by_column_ascending[chromium-Customer]","tests","2026-12-01","skipped","2026-12-01","","test_sort_contracts","",""
+"Create a customer and verify it is shown on the detail page.","4002","test_create_customer_successfully[chromium]","tests","2026-12-01","passed","2026-12-01","","test_create_customer","",""
+"The second click reverses the order of the currently displayed rows.","0","test_sort_contracts_by_column_descending_on_second_click[chromium-Start Date]","tests","2026-12-01","skipped","2026-12-01","","test_sort_contracts","",""
+"Create a minimal contract, edit its required subject, and verify the update.","19239","test_edit_contract_successfully[chromium]","tests","2026-12-01","passed","2026-12-01","","test_edit_contract","",""
