@@ -1,3 +1,0 @@
-22:34:42 | INFO | Creating new authentication session
-22:34:47 | INFO | Navigating to https://crm.anhtester.com/admin
-22:34:50 | INFO | Authenticated as: admin@example.com
