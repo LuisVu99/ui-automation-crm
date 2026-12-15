@@ -1,0 +1,28 @@
+17:19:59 | INFO | Creating new authentication session
+17:20:04 | INFO | Navigating to https://crm.anhtester.com/admin
+17:20:07 | INFO | Authenticated as: admin@example.com
+17:20:38 | ERROR | Test failed. Screenshot saved: screenshots/test_create_contract_successfully[chromium].png
+17:20:39 | INFO | Navigating to https://crm.anhtester.com/admin
+17:20:41 | INFO | Authenticated as: admin@example.com
+17:21:13 | ERROR | Test failed. Screenshot saved: screenshots/test_create_customer_successfully[chromium].png
+17:21:13 | INFO | Navigating to https://crm.anhtester.com/admin
+17:21:16 | INFO | Authenticated as: admin@example.com
+17:21:47 | ERROR | Test failed. Screenshot saved: screenshots/test_delete_contract_successfully[chromium].png
+17:21:48 | INFO | Navigating to https://crm.anhtester.com/admin
+17:21:50 | INFO | Authenticated as: admin@example.com
+17:22:22 | ERROR | Test failed. Screenshot saved: screenshots/test_edit_contract_successfully[chromium].png
+17:22:22 | INFO | Navigating to https://crm.anhtester.com/admin
+17:22:24 | INFO | Authenticated as: admin@example.com
+17:22:25 | INFO | Navigating to https://crm.anhtester.com/admin
+17:22:27 | INFO | Authenticated as: admin@example.com
+17:22:27 | INFO | Navigating to https://crm.anhtester.com/admin
+17:22:30 | INFO | Authenticated as: admin@example.com
+17:22:30 | INFO | Navigating to https://crm.anhtester.com/admin
+17:22:33 | INFO | Authenticated as: admin@example.com
+17:22:33 | INFO | Navigating to https://crm.anhtester.com/admin
+17:22:36 | INFO | Authenticated as: admin@example.com
+17:22:36 | INFO | Navigating to https://crm.anhtester.com/admin
+17:22:38 | INFO | Authenticated as: admin@example.com
+17:22:43 | INFO | Navigating to https://crm.anhtester.com/admin
+17:22:45 | INFO | Authenticated as: admin@example.com
+17:22:45 | ERROR | Test failed. Screenshot saved: screenshots/test_verify_progress_bar[chromium-invoice_progress].png
