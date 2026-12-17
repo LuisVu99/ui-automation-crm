@@ -1,0 +1,24 @@
+03:43:43 | INFO | Creating new authentication session
+03:43:49 | INFO | Navigating to https://crm.anhtester.com/admin
+03:43:52 | INFO | Authenticated as: admin@example.com
+03:44:01 | INFO | Navigating to https://crm.anhtester.com/admin
+03:44:04 | INFO | Authenticated as: admin@example.com
+03:44:09 | INFO | Navigating to https://crm.anhtester.com/admin
+03:44:12 | INFO | Authenticated as: admin@example.com
+03:44:27 | INFO | Navigating to https://crm.anhtester.com/admin
+03:44:30 | INFO | Authenticated as: admin@example.com
+03:44:50 | INFO | Navigating to https://crm.anhtester.com/admin
+03:44:53 | INFO | Authenticated as: admin@example.com
+03:44:53 | INFO | Navigating to https://crm.anhtester.com/admin
+03:44:56 | INFO | Authenticated as: admin@example.com
+03:44:57 | INFO | Navigating to https://crm.anhtester.com/admin
+03:44:59 | INFO | Authenticated as: admin@example.com
+03:45:00 | INFO | Navigating to https://crm.anhtester.com/admin
+03:45:03 | INFO | Authenticated as: admin@example.com
+03:45:03 | INFO | Navigating to https://crm.anhtester.com/admin
+03:45:06 | INFO | Authenticated as: admin@example.com
+03:45:07 | INFO | Navigating to https://crm.anhtester.com/admin
+03:45:10 | INFO | Authenticated as: admin@example.com
+03:45:15 | INFO | Navigating to https://crm.anhtester.com/admin
+03:45:17 | INFO | Authenticated as: admin@example.com
+03:45:18 | ERROR | Test failed. Screenshot saved: screenshots/test_verify_progress_bar[chromium-invoice_progress].png
