@@ -1,3 +1,0 @@
-03:57:49 | INFO | Navigating to https://crm.anhtester.com/admin
-03:57:51 | INFO | Authenticated as: admin@example.com
-03:58:24 | ERROR | Test failed. Screenshot saved: screenshots/test_verify_search_result[chromium].png
