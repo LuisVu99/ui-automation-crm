@@ -1,0 +1,34 @@
+05:07:06 | INFO | Creating new authentication session
+05:07:12 | INFO | Navigating to https://crm.anhtester.com/admin
+05:07:15 | INFO | Authenticated as: admin@example.com
+05:07:49 | ERROR | Test failed. Screenshot saved: screenshots/test_create_contract_successfully[chromium].png
+05:07:50 | INFO | Navigating to https://crm.anhtester.com/admin
+05:07:53 | INFO | Authenticated as: admin@example.com
+05:08:26 | ERROR | Test failed. Screenshot saved: screenshots/test_create_customer_successfully[chromium].png
+05:08:27 | INFO | Navigating to https://crm.anhtester.com/admin
+05:08:30 | INFO | Authenticated as: admin@example.com
+05:09:04 | ERROR | Test failed. Screenshot saved: screenshots/test_delete_contract_successfully[chromium].png
+05:09:05 | INFO | Navigating to https://crm.anhtester.com/admin
+05:09:08 | INFO | Authenticated as: admin@example.com
+05:09:42 | ERROR | Test failed. Screenshot saved: screenshots/test_edit_contract_successfully[chromium].png
+05:09:42 | INFO | Navigating to https://crm.anhtester.com/admin
+05:09:45 | INFO | Authenticated as: admin@example.com
+05:09:45 | INFO | Navigating to https://crm.anhtester.com/admin
+05:09:48 | INFO | Authenticated as: admin@example.com
+05:09:49 | INFO | Navigating to https://crm.anhtester.com/admin
+05:09:52 | INFO | Authenticated as: admin@example.com
+05:09:52 | INFO | Navigating to https://crm.anhtester.com/admin
+05:09:55 | INFO | Authenticated as: admin@example.com
+05:09:55 | INFO | Navigating to https://crm.anhtester.com/admin
+05:09:59 | INFO | Authenticated as: admin@example.com
+05:09:59 | INFO | Navigating to https://crm.anhtester.com/admin
+05:10:02 | INFO | Authenticated as: admin@example.com
+05:10:34 | ERROR | Test failed. Screenshot saved: screenshots/test_verify_search_result[chromium].png
+05:10:35 | INFO | Navigating to https://crm.anhtester.com/admin
+05:10:38 | INFO | Authenticated as: admin@example.com
+05:10:38 | ERROR | Test failed. Screenshot saved: screenshots/test_verify_progress_bar[chromium-invoice_progress].png
+05:10:38 | INFO | Navigating to https://crm.anhtester.com/admin
+05:10:41 | INFO | Authenticated as: admin@example.com
+05:10:41 | INFO | Navigating to https://crm.anhtester.com/admin
+05:10:44 | INFO | Authenticated as: admin@example.com
+05:10:45 | ERROR | Test failed. Screenshot saved: screenshots/test_verify_progress_bar[chromium-project_progress].png

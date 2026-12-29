@@ -1,3 +1,0 @@
-03:39:28 | INFO | Navigating to https://crm.anhtester.com/admin
-03:39:31 | INFO | Authenticated as: admin@example.com
-03:40:05 | ERROR | Test failed. Screenshot saved: screenshots/test_delete_contract_successfully[chromium].png
