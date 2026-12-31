@@ -1,0 +1,7 @@
+04:04:25 | INFO | Creating new authentication session
+04:04:29 | INFO | Navigating to https://crm.anhtester.com/admin
+04:04:32 | INFO | Authenticated as: admin@example.com
+04:05:06 | ERROR | Test failed. Screenshot saved: screenshots/test_create_contract_successfully[chromium].png
+04:05:06 | INFO | Navigating to https://crm.anhtester.com/admin
+04:05:08 | INFO | Authenticated as: admin@example.com
+04:05:41 | ERROR | Test failed. Screenshot saved: screenshots/test_create_customer_successfully[chromium].png

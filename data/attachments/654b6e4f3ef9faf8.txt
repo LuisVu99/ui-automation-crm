@@ -1,3 +1,0 @@
-05:10:45 | INFO | Navigating to https://crm.anhtester.com/admin
-05:10:48 | INFO | Authenticated as: admin@example.com
-05:10:48 | ERROR | Test failed. Screenshot saved: screenshots/test_verify_progress_bar[chromium-task_progress].png
